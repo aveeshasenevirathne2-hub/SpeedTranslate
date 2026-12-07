@@ -1,0 +1,12 @@
+*.dmg
+SpeedTranslate.app/
+dmg_staging/
+build/
+SpeedTranslate
+audio-capture
+*.o
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
